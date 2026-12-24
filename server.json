@@ -1,0 +1,10 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.becise/becise",
+  "title": "Becise",
+  "description": "Coaches slides and charts for clarity, then builds revised PowerPoint slides and rebuilt charts.",
+  "version": "1.0.0",
+  "websiteUrl": "https://becise.com/mcp",
+  "repository": { "url": "https://github.com/becise/becise-mcp", "source": "github" },
+  "remotes": [ { "type": "streamable-http", "url": "https://becise.io/mcp" } ]
+}
